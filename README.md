@@ -1,1 +1,1 @@
-# neuro-ai-chcatbot
+# neuro-ai-chatbot
